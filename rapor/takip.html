@@ -323,7 +323,7 @@ tbody tr:last-child td { border-bottom: 0; }
   <div class="chip">Sonraki Fed kararı: <b>09.12.2026</b></div>
   <div class="chip">Açık pozisyon: <b>6</b> / 21 · 37 işlem günü · fark SPY'a göre +%2.88</div>
 </div>
-<p class="small muted">Piyasa verisi 01.12.2026 kapanışı · güncellendi 02.12.2026 11:42</p></section>
+<p class="small muted">Piyasa verisi 01.12.2026 kapanışı · güncellendi 02.12.2026 16:58</p></section>
 
 <section id="sinyaller"><h2>Günün sinyalleri <span class="count">0</span></h2>
 <div class="note">Bu kartlar, testlerden geçmiş kuralların bugünkü kapanışa göre ürettiği sinyallerdir. Kişisel yatırım tavsiyesi değildir. Hedef, stop ve olasılıklar aynı kuralın geçmişteki gerçek sonuçlarından hesaplanır, gelecek için garanti değildir. Güven seviyesi, geçmiş örneğin büyüklüğü ve tutarlılığına göre belirlenir; kâr olasılığı anlamına gelmez.</div>
@@ -500,7 +500,7 @@ if (!seen) openTour();
 
 // Bütçe hesaplayıcısı: geçmişin hesabı, tahmin değil
 (function(){
-const C = {"r0": 49.3184, "r1": 50.8289, "d0": "9 Ekim", "d1": "1 Aral\u0131k", "ret": -0.019069861018350176, "spy": -0.047910443817996584, "trades": 116, "sleeves": [{"key": "pead", "name": "Karne Avc\u0131s\u0131", "emoji": "\ud83d\udccb", "share": 0.3333333333333333, "k": 10, "trades": 49, "p10": -0.05968583371218139, "p90": 0.07097904161042283, "mean": 0.007573790216093167}, {"key": "rsi2", "name": "\u0130ndirim Avc\u0131s\u0131", "emoji": "\ud83c\udff7\ufe0f", "share": 0.3333333333333333, "k": 10, "trades": 61, "p10": -0.02744348388808524, "p90": 0.03454567770904124, "mean": 0.005670946064324855}, {"key": "trend", "name": "R\u00fczg\u00e2r Takip\u00e7isi", "emoji": "\u26f5", "share": 0.3333333333333333, "k": 1, "trades": 6, "p10": -0.02187394264486061, "p90": 0.09019248077468511, "mean": 0.01875941548886715}], "prices": [171.28, 236.7, 111.49, 397.57, 353.01, 93.11]};
+const C = {"r0": 49.3184, "r1": 50.8289, "d0": "9 Ekim", "d1": "1 Aral\u0131k", "ret": -0.019069861016400957, "spy": -0.047910443817996584, "trades": 116, "sleeves": [{"key": "pead", "name": "Karne Avc\u0131s\u0131", "emoji": "\ud83d\udccb", "share": 0.3333333333333333, "k": 10, "trades": 49, "p10": -0.05968583371218139, "p90": 0.07097904161042283, "mean": 0.007573790216093167}, {"key": "rsi2", "name": "\u0130ndirim Avc\u0131s\u0131", "emoji": "\ud83c\udff7\ufe0f", "share": 0.3333333333333333, "k": 10, "trades": 61, "p10": -0.02744348388808524, "p90": 0.03454567770904124, "mean": 0.005670946064324855}, {"key": "trend", "name": "R\u00fczg\u00e2r Takip\u00e7isi", "emoji": "\u26f5", "share": 0.3333333333333333, "k": 1, "trades": 6, "p10": -0.02187394264486061, "p90": 0.09019248077468511, "mean": 0.01875941548886715}], "prices": [171.28, 236.7, 111.49, 397.57, 353.01, 93.11]};
 const box = document.getElementById('calc'), out = document.getElementById('cOut');
 if (!C) { box.innerHTML = '<div class="empty">Dolar/TL kuru alınamadığı için hesaplayıcı bu gece çalışmadı.</div>'; return; }
 const iB = document.getElementById('cBudget'), iF = document.getElementById('cFee'), iX = document.getElementById('cFx');
